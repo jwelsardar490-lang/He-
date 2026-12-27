@@ -1,0 +1,1 @@
+RA CRACKED branded build. Original engine logic retained from supplied ZIP. Dashboard name and embedded logo replaced. Contact Admin button removed. No browser or Quotex live testing performed.
